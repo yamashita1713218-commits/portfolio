@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <!--しっぽり明朝-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <!--Zen kaku Gothic New-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/ress.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Portfolio | Works</title>
+    <link rel="icon" href="./img/SVG/fab.svg">
+</head>
+
+<body>
+    <header class="header-work">
+        <div class="page-header-contents">
+            <div class="header-logo">
+                <a href="index.html"><img src="./img/SVG/po_logo.svg" alt="ポートフォリオロゴ"></a>
+            </div>
+            <nav class="pc-nav-contents">
+                <h2 class="visually-hidden">グローバルナビゲーション</h2>
+                <ul class="pc-nav-contents">
+                    <li><a href="./index.html#works">デザインしたもの</a></li>
+                    <li><a href="./index.html#about">わたしのこと</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            <!--ハンバーガーボタン START-->
+            <div id="hamburger" class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <!--ハンバーガーボタン END-->
+        </div>
+    </header>
+    <!--スマホ用ドロワーメニュー START-->
+    <nav id="header-menu">
+        <ul>
+            <li><a href="./index.html#works">デザインしたもの</a></li>
+            <li><a href="./index.html#about">わたしのこと</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+    </nav>
+    <!--スマホ用ドロワーメニュー END-->
+
+    <main>
+        <section class="works" id="works">
+
+            <div class="works-top-box js-fade">
+                <div class="works-top-inner">
+                    <div class="works-title-box">
+
+                        <h2 class="works-title">サンドイッチ屋のチラシデザイン</h2>
+                    </div>
+                    <div class="works-img">
+                        <img src="./img/sand.jpg" alt="サンドイッチデザイン写真">
+                    </div>
+                </div>
+            </div>
+
+            <div class="works-overview js-fade">
+                <p>移動型販売のサンドイッチ屋さんを知ってもらうためのチラシです。<br>
+                    インスタグラムへ誘導させることを目的に制作しました。<br>
+                    野菜サンドメインと、フルーツサンドメインの２種類のチラシをデザインしました。</p>
+            </div>
+
+            <div class="works-pages js-fade">
+                <div class="works-page-box">
+                    <h4 class="works-page-blue">コンセプト</h4>
+                    <p class="works-page-desc">
+                        野菜サンド：野菜の緑をポイントにしたデザインインスタのQRコードが目立つようにタグのようなデザインを取り入れました。<br>
+
+                        スイーツサンド：果物を目立たせたデザイン淡い色を使用し、クリームや甘さを表現しました。
+                    </p>
+                </div>
+                <div class="works-page-box">
+                    <h4 class="works-page-blue">ターゲット</h4>
+                    <p class="works-page-desc">
+                        ・20代〜30代<br>
+                        ・野菜、スイーツ好きの女性
+                    </p>
+                </div>
+                <div class="works-page-box">
+                    <h4 class="works-page-blue">ポイント</h4>
+                    <p class="works-page-desc">
+                        ・昭和のレトロな町中華を残しつつ、令和の感性もプラス<br>
+                        ・カラー：赤（食欲、火）×金（幸福）
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mockup-design js-fade">
+            <img src="./img/mok_sand.jpg" alt="サンドイッチデザイン写真">
+        </section>
+
+        <section class="contact" id="contact">
+
+            <div class="contact-content">
+                <p class="contact-text">
+                    ご覧いただきありがとうございました
+                </p>
+                <h2 class="contact-title en">CONTACT</h2>
+                <p class="contact-lead">
+                    お問い合わせはこちらから
+                </p>
+                <form name="contact" method="post" data-netlify="true">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p>
+                        <label for="name">
+                            <span class="label-text">お名前</span>
+                        </label>
+                        <input id="name" type="text" name="name" placeholder="お名前" required>
+                    </p>
+                    <p>
+                        <label for="email">
+                            <span class="label-text">メールアドレス</span>
+                        </label>
+                        <input id="email" type="email" name="email" placeholder="メールアドレス" required>
+                    </p>
+                    <p>
+                        <label for="message">
+                            <span class="label-text">お問い合わせ内容</span>
+                        </label>
+                        <textarea id="message" name="message" placeholder="お問い合わせ内容" required></textarea>
+                    </p>
+                    <p class="form-submit">
+                        <button type="submit">送信する</button>
+                    </p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <button class="back-to-top" aria-label="トップへ戻る">TOP</button>
+
+
+    <footer>
+        <small>&comp; 2026 yamashita_portfolio</small>
+    </footer>
+
+</body>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const btn = document.querySelector(".back-to-top");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                btn.classList.add("is-show");
+            } else {
+                btn.classList.remove("is-show");
+            }
+        });
+
+        btn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    });
+</script>
+
+
+<script>
+    const menu = document.querySelector('#header-menu');
+    const btn = document.querySelector('#hamburger');
+
+    btn.addEventListener('click', () => {
+        btn.classList.toggle('open');
+        menu.classList.toggle('open');
+    })
+
+    menu.addEventListener('click', () => {
+        btn.classList.toggle('open');
+        menu.classList.toggle('open');
+    })
+
+</script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const targets = document.querySelectorAll(".js-fade");
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-show");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        targets.forEach(el => observer.observe(el));
+    });
+
+</script>
+
+
+</html>
